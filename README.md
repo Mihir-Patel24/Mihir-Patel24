@@ -1,15 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=220&section=header&text=Mihir%20Patel&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=AI%20%26%20Machine%20Learning%20Engineering%20Student%20%7C%20AI%2FML%20Developer&descAlignY=55&descSize=18" width="100%"/>
+  <img src="https://github.com/Mihir-Patel24.png?size=300" alt="Mihir Patel" width="170" height="170" style="border-radius:50%; border:3px solid #7dd3fc; box-shadow:0 10px 30px rgba(125, 211, 252, 0.25);" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Building+Agentic+AI+Systems+with+LangGraph+%26+RAG;Computer+Vision+%7C+YOLOv8+%2F+YOLOv11+%2F+DeepFace;Crafting+Civic+Eye+%F0%9F%9A%A8+%26+Equinox+Flow+%F0%9F%92%B9;Python+%7C+TensorFlow+%7C+FastAPI+%7C+LLMs" alt="Typing SVG" />
-</a>
+  <h1>Hi, I'm Mihir Patel 👋</h1>
+  <h3>AI & Machine Learning Engineering Student | AI/ML Developer</h3>
+  <p>Building agentic AI systems, computer vision pipelines, and civic-tech solutions.</p>
 
-<br/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Building+Agentic+AI+Systems+with+LangGraph+%26+RAG;Computer+Vision+%7C+YOLOv8+%2F+YOLOv11+%2F+DeepFace;Crafting+Civic+Eye+%F0%9F%9A%A8+%26+Equinox+Flow+%F0%9F%92%B9;Python+%7C+TensorFlow+%7C+FastAPI+%7C+LLMs" alt="Typing SVG" />
+  </a>
 
-<img src="https://komarev.com/ghpvc/?username=Mihir-Patel24&label=Profile%20Views&color=7dd3fc&style=flat" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/Mihir-Patel24?label=Followers&style=flat&color=7dd3fc" alt="GitHub followers"/>
+  <br/>
+
+  <img src="https://komarev.com/ghpvc/?username=Mihir-Patel24&label=Profile%20Views&color=7dd3fc&style=flat" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/Mihir-Patel24?label=Followers&style=flat&color=7dd3fc" alt="GitHub followers"/>
 
 </div>
 
@@ -66,12 +70,12 @@ AI-powered civic issue reporting platform that detects public infrastructure pro
 
 <br/>
 
-### 💹 Equinox Flow
+### 💹 EquinoxNexus
 
 Agentic AI financial digital twin using LangGraph, RAG, and multiple AI agents to provide personalized financial planning, expense prediction, and risk analysis.
 
 <div align="left">
-<a href="https://github.com/Mihir-Patel24/Equinox-Flow">
+<a href="https://github.com/Mihir-Patel24/Equinox_Nexus">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mihir-Patel24&repo=Equinox-Flow&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc" alt="Equinox Flow repo card"/>
 </a>
 </div>
