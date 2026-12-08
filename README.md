@@ -1,115 +1,113 @@
+
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · mihir-patel24</sub></p>
-<h1>Mihir Patel</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+# Hi, I'm Mihir Patel 👋
 
-<p><a href="https://github.com/mihir-patel24">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/188744185?v=4" width="180" alt="Mihir Patel GitHub avatar" />
-</td>
-</tr>
-</table>
+### AI/ML Engineer | Software Developer | Building Intelligent Applications
+
+I build practical software at the intersection of **Artificial Intelligence, Machine Learning, and Full-Stack Development**.
+
+Currently exploring Agentic AI, RAG systems, and intelligent applications.
+
+<a href="https://github.com/mihir-patel24">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:mihiryogeshpatel2324@email.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · Dart · TypeScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>14 repositories · 3 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>306 contributions · 24 active days</p></td>
-</tr>
-</table>
+## 👨‍💻 About Me
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+- 🎓 Third-year B.Tech student specializing in **AI & Machine Learning** at VIT Pune.
+- 🤖 Interested in Agentic AI, RAG, LLM applications, and Machine Learning.
+- 💻 Building full-stack applications using Python, FastAPI, Flutter, and modern web technologies.
+- 🔬 Former AI Research Intern at IEEE Computational Intelligence Society, Pune Chapter.
+- 🏆 Hackathon winner and problem solver who enjoys building solutions for real-world challenges.
+- 🌱 Currently exploring multi-agent systems, AI governance, and intelligent automation.
 
-<h2>Proof at a glance</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>14</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>306</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+## 🚀 Featured Projects
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mihir-patel24"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Mihir Patel GitHub proof metrics" />
-</picture></a>
+| Project | Description | Technologies |
+|---|---|---|
+| **EquinoxNexus** | AI-powered financial digital twin for relocation and financial scenario simulation. | Python, LangGraph, FastAPI, Next.js, PostgreSQL |
+| **Civic Eye** | AI-powered civic governance platform for intelligent complaint processing and tracking. | Python, YOLOv8, BERT, Groq, ChromaDB |
+| **IndustrialMaint** | Hybrid AI predictive maintenance system for tool wear, RUL, and machine failure prediction. | Python, Machine Learning, Streamlit |
+| **SevaSetu** | Voice-first government service and document-readiness application. | Flutter, Dart, Firebase |
+| **TuneWithin** | AI-powered music companion connecting emotional context with personalized soundscapes. | AI, Generative AI |
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,dart,js,ts" />
 </p>
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&repos=mihir-patel24%2FMihir-Patel24%2Cmihir-patel24%2FIndustrialMaint%2Cmihir-patel24%2FTuneWithin%2Cmihir-patel24%2FSeva-Setu&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&repos=mihir-patel24%2FMihir-Patel24%2Cmihir-patel24%2FIndustrialMaint%2Cmihir-patel24%2FTuneWithin%2Cmihir-patel24%2FSeva-Setu&v=recruiter-projects-1&mode=dark" width="100%" alt="Mihir Patel selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Mihir-Patel24/Mihir-Patel24">Mihir-Patel24</a></h3>
-<p>My Github profile</p>
-<p><sub>⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/Mihir-Patel24/Mihir-Patel24">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Mihir-Patel24/IndustrialMaint">IndustrialMaint</a></h3><p>A Hybrid AI-powered predictive maintenance system by integrating tool wear prediction, Remaining Useful Life (RUL) estimation, and machine failure pre</p><p><sub>Python · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Mihir-Patel24/TuneWithin">TuneWithin</a></h3><p>TuneWithin is an AI-powered music companion that transforms your emotions into personalized soundscapes. Using mood detection and generative AI, it cu</p><p><sub>Open source · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Mihir-Patel24/Seva-Setu">Seva-Setu</a></h3><p>Voice-first civic intelligence Flutter app that acts as a digital Seva Kendra operator—guiding citizens through government services, scheme eligibilit</p><p><sub>Dart · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Mihir Patel technology stack" />
-</picture>
+### AI / Machine Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn" />
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>34% of public code</sub></td>
-<td width="20%" align="center"><strong>Dart</strong><br /><sub>28% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>24% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>6% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
-</tr>
-</table>
+**Currently exploring:** LangChain, LangGraph, RAG, LLM applications, multi-agent systems, XGBoost, and Prophet.
 
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Mihir Patel contribution activity" />
-</picture>
+### Backend, Frontend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,nextjs,react,flutter,firebase,postgres,mongodb,mysql" />
 </p>
 
-<hr />
+### Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" />
+</p>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/mihir-patel24">GitHub</a></td>
-</tr>
-</table>
+---
 
-<p align="center"><sub>Mihir Patel · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mihir-patel24">GitSkins</a></sub></p>
+## 🏆 Achievements
+
+- 🥇 Hackathon Winner – IIT Gandhinagar.
+- 🥇 Internal Smart India Hackathon Winner.
+- 🥈 Runner-Up – CuriousPARC 2026.
+- ⭐ Top 7 – Infotsav, IIIT Gwalior.
+- 🎯 Finalist – Ideathon, IIIT Pune.
+
+---
+
+## 🔬 Research
+
+**Fauna Scope – Wildlife Camera Trap Image Classification and Species Detection**
+
+Presented research work at ICICV 2026.
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mihir-patel24&show_icons=true&hide_border=true&theme=transparent" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mihir-patel24&layout=compact&hide_border=true&theme=transparent" />
+
+<img width="95%" src="https://streak-stats.demolab.com?user=mihir-patel24&hide_border=true&theme=transparent" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Building ideas into working software.
+
+*Always learning. Always building.*
+
+</div>
