@@ -54,8 +54,8 @@
 <tr>
 <td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&repos=mihir-patel24%2FMihir-Patel24%2Cmihir-patel24%2FIndustrialMaint%2Cmihir-patel24%2FTuneWithin%2Cmihir-patel24%2FSeva-Setu&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&repos=mihir-patel24%2FMihir-Patel24%2Cmihir-patel24%2FIndustrialMaint%2Cmihir-patel24%2FTuneWithin%2Cmihir-patel24%2FSeva-Setu&v=recruiter-projects-1&mode=dark" width="100%" alt="Mihir Patel selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&repos=mihir-patel24%2FEquinox_Nexus%2Cmihir-patel24%2FIndustrialMaint%2Cmihir-patel24%2FLegal_M%2Cmihir-patel24%2FSeva-Setu&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=mihir-patel24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188744185%3Fv%3D4&repos=mihir-patel24%2FEquinox_Nexus%2Cmihir-patel24%2FIndustrialMaint%2Cmihir-patel24%2FLegal_Metrology_System%2Cmihir-patel24%2FSeva-Setu&v=recruiter-projects-1&mode=dark" width="100%" alt="Mihir Patel selected projects" />
 </picture>
 </td>
 <td width="42%" valign="top">
