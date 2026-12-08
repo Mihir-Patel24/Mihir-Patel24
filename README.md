@@ -6,7 +6,7 @@
 
 </div>
 
-**AI/ML Engineer** · B.Tech CSE (AI & ML), Vishwakarma Institute of Technology, Pune · Class of 2028 · CGPA 9.35/10
+**AI/ML Engineer** · 
 
 I build multi-agent, computer vision and predictive ML applications.
 
@@ -19,9 +19,9 @@ I build multi-agent, computer vision and predictive ML applications.
 
 ## Projects
 
-- **EquinoxNexus** (in progress): Financial digital twin that simulates international relocation, using LangGraph agents and RAG
-- **Civic Eye:** Civic complaint platform with image, voice and text input, using YOLOv8 and BERT
-- **Legal Metrology:** Web and mobile system for inspecting product packaging for compliance violations
+- **[EquinoxNexus](https://github.com/Mihir-Patel24/Equinox_Nexus)** (in progress): Financial digital twin that simulates international relocation, using LangGraph agents and RAG
+- **[Civic Eye](https://github.com/Mihir-Patel24/civic_eye):** Civic complaint platform with image, voice and text input, using YOLOv8 and BERT
+- **[Legal Metrology](https://github.com/Mihir-Patel24/Legal_Mertrology_System):** Web and mobile system for inspecting product packaging for compliance violations
 - **[SevaSetu](https://github.com/Mihir-Patel24/Seva-Setu):** Flutter app for government document readiness with OCR, voice assistance and Firebase
 - **[IndustrialMaint](https://github.com/Mihir-Patel24/IndustrialMaint):** The predictive maintenance system from my internship work
 
